@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Callisthénie CARL</title>
+<meta name="description" content="Programme quotidien de callisthénie avec exercices visuels animés">
+<meta name="theme-color" content="#12182d">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAA2ElEQVR4nMWWQRLCMAhFU8etG1eu3Xs8T9E79hK9gIs41CL8AAX9yw6fl0AaMl1vj1apU2n21trZErTMq/j9/rwMvRMukZbajlEBLPV3lmEAApDZUgQcLDTZlf0zTKwnb3IPMqZmDBGw24GlpUMMAoC4sDZArDgOQJHegIPVHwO60uvDAV3LvAY2pLk4gIJcDOD6VZNJ1AZXP4BLmAexVmuuzKsCASoO6A5Qpw0ArtwcACmXkXlViCsTZrJ3ZGILGjjGWuEF/enZomURFXx4WTAJT8fjKv+TX1uPZQUwZ3CHAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFWklEQVR4nO2dQY7cOAxFncFss5nVrLOf4+UUuWMukQvMQoBhVDWrSrJEflLv7Rswf15/yuVq59s///53AHzFX9EXALogB5ggB5ggB5ggB5ggB5ggB5ggB5ggB5ggB5ggB5ggB5ggB5j8HX0BAfz+9Wfgp378/D79SsT5Vv6R/ZgKn1Bel5pyrBPCoqQodeTwF8KijCjp5dBx4pnsliSWQ1mLK3kVySdHFieeSWdJJjnyanElkSI55KihxZUUiqjLUU+LK+KKSH98XtuMQ35A0eYQT206mhUiJ8duWlxRU0RrrexsxqE3vpAcatGEIBWCxFqRSkQEhRUTL0eIGb3Rp7jI6QTL4Rb63KCTXnYvYXI45OuTbJlBnomRY2mgUVHWGypAjkUhhm/okzIDesuxIjgdLa4UmNRVjul5aWpxJfXIfnLMjUlfiytJZ3eSY2I6ubS4ki4EDzlmhZJXiyuJ0lj+bCVRFj7MGsTh8xWhB28vKGNGI8s4a9fKfbuz5DjGnXxyrxXMeMvwgLkPpJjxOV1ZecYieubYx4yjZ9gKn5CKr1JZXufmn8z85sCMYV6MH5LMZDkw4yZfhhCVjOiZA04Cf2dmnjmojVm0JMMzkXhhXHgKaogEMm2tDNeGSBDwzBw5MKMkHEjBZIIc1EZVwpoDM/S5Kwevii4MZw4wuSUHtVEbmgNMvOWgNhIxLgdvXCmPa3NQG7kYlIPa2AG/5qA20sHdCpiMyDGwU6iNjNAcYIIcYOIhBzslKd1ycBO7D6wVMFkuBzslLzQHmPTJwYFjK2gOMFkrBweO1NAcYOL6t7JfHlloF4vwuJzkeHGSFfmLcilE4up4BcPYw1jZt6FpIhXXwjNHrxnH9rfKanHJvYd0Wz8E4+JuBUwU5diwPO6MvC4uRTlABFE5tiqP+8MuiktUDlAAOcAEOcAEOcAEOcBEVI6tHrLcH3ZRXKJygAKKcmxVG407I6+LS1EOEGHtI3u3nyqAYFxrH9n3Xvq2ZjTU4ur7z3h6P8M/r/7tD26uxQMicTl9h7QNE/6N2SyIxOX67XM86CI8Lu5WwGStHFt9LaMeNAeY9MkRvgXBE5oDTJbLwbEjLzQHmHTLwbFjHzyag82SFNYKmCAHmIzIMXDsYLNkhOYAEz85KI90DMrBDe0OuK4VyiMX43JQHuXxPpBSHongbgVMbskxtlkojyzQHGByVw7KozBhzYEf+kyQY/ieFj/E4cwBJnPkoDxKMq058KMeEmsFPx74/euPQiZ9r2B4y52ReFjTeMgwMBaJ5oAXBFbIZDnuaK5QpOF8GUJUMvObAz+Gefv//jkz+cxxcnOY3c4fH8blHIvomWOrCvl8WOdYVjXHMWOSHfpjLCWfZOTeQ3qlfH8MD+iTzMLmaEwZo16FpIhF9MzxQLEKyTLOcjlm2Z0l0LfMGsShTZevlcbEf9q8KyZdCE5yHLN/9XMpknR2PzmOBatBX5HUI7vKcaw5OmgqUmBSbzmOZUdLHUXKDBggx7H41iPKknpDxchxuNya+gRaZpBnwuRouH16MTffpJfdS7AcR9CnW72hp7jI6cTLcRT69HMi4WYcInI0UKShoEVD6MGbTiiBSIUgJMchFo0/auMLrZUru60YNS0aonI0dlBEU4uG1lp5QDm4KYgPKN0cJ/UqRFyLRg45GjUUSaFFI5McjbyKJNKikU+OkyyWpHPiJLEcDWVF8mrRSC/HiY4l2Z04qSPHFX9RyghxpaYcV9aJUlKIK/XleEb5b5el2FEO+BDpj88hFuQAE+QAE+QAE+QAE+QAE+QAE+QAE+QAE+QAE+QAE+QAE+QAk/8BaZz9+EyCxIoAAAAASUVORK5CYII=">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Callisthénie">
+<style>
+  :root{
+    --bg:#12182d;
+    --bg2:#1a2140;
+    --accent:#f0a320;
+    --accent-dim:#f0a32033;
+    --white:#ffffff;
+    --grey:#8b93b0;
+    --green:#3ecf8e;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color: transparent;}
+  html,body{
+    margin:0; padding:0; background:var(--bg); color:var(--white);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    min-height:100vh;
+  }
+  header{
+    padding:20px 16px 14px; text-align:center;
+    border-bottom:1px solid #ffffff12;
+    position:sticky; top:0; background:var(--bg); z-index:10;
+  }
+  header h1{
+    margin:0; font-size:22px; letter-spacing:0.5px;
+  }
+  header h1 span{color:var(--accent);}
+  header .sub{color:var(--grey); font-size:13px; margin-top:4px;}
+
+  .days-nav{
+    display:flex; overflow-x:auto; gap:8px; padding:12px 16px;
+    scrollbar-width:none;
+  }
+  .days-nav::-webkit-scrollbar{display:none;}
+  .day-pill{
+    flex:0 0 auto; padding:8px 14px; border-radius:20px;
+    background:var(--bg2); color:var(--grey); font-size:13px;
+    border:1px solid #ffffff12; white-space:nowrap; cursor:pointer;
+    transition:all .2s;
+  }
+  .day-pill.active{
+    background:var(--accent); color:#12182d; font-weight:600; border-color:var(--accent);
+  }
+  .day-pill.done::after{content:" ✓"; }
+
+  main{padding:8px 16px 100px;}
+
+  .day-title{
+    font-size:19px; font-weight:700; margin:10px 0 2px;
+  }
+  .day-focus{color:var(--accent); font-size:14px; margin-bottom:16px;}
+
+  .progress-bar-wrap{
+    height:6px; background:#ffffff14; border-radius:6px; overflow:hidden; margin-bottom:18px;
+  }
+  .progress-bar-fill{
+    height:100%; background:var(--accent); width:0%; transition:width .3s;
+  }
+
+  .exercise-card{
+    background:var(--bg2); border-radius:16px; padding:14px; margin-bottom:14px;
+    border:1px solid #ffffff10; transition:border-color .2s;
+  }
+  .exercise-card.completed{border-color:var(--green);}
+  .ex-top{display:flex; gap:14px; align-items:center;}
+  .ex-visual{
+    width:78px; height:78px; flex:0 0 78px; background:#0d1226;
+    border-radius:12px; display:flex; align-items:center; justify-content:center;
+    overflow:hidden;
+  }
+  .ex-info{flex:1; min-width:0;}
+  .ex-name{font-size:15px; font-weight:600; margin:0 0 2px;}
+  .ex-detail{font-size:13px; color:var(--grey); margin:0;}
+  .ex-check{
+    flex:0 0 auto; width:34px; height:34px; border-radius:50%;
+    border:2px solid var(--grey); display:flex; align-items:center; justify-content:center;
+    cursor:pointer; font-size:16px; color:transparent; transition:all .2s;
+  }
+  .ex-check.checked{
+    background:var(--green); border-color:var(--green); color:var(--bg);
+  }
+  .ex-timer-row{display:flex; align-items:center; gap:10px; margin-top:10px;}
+  .timer-btn{
+    background:var(--accent-dim); color:var(--accent); border:none; border-radius:8px;
+    padding:7px 12px; font-size:13px; font-weight:600; cursor:pointer;
+  }
+  .timer-display{font-size:13px; color:var(--grey);}
+
+  .day-complete-msg{
+    text-align:center; padding:20px; color:var(--green); font-weight:600; font-size:15px;
+  }
+
+  /* Stick figure SVG animations */
+  .fig{width:56px; height:56px;}
+  .fig line, .fig circle, .fig path{
+    stroke:var(--accent); stroke-width:3; fill:none; stroke-linecap:round;
+  }
+  .fig circle.head{fill:var(--accent); stroke:none;}
+
+  @keyframes squat{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(10px);}
+  }
+  @keyframes pushup{
+    0%,100%{transform:translateY(0) rotate(0deg);}
+    50%{transform:translateY(6px) rotate(-3deg);}
+  }
+  @keyframes planktilt{
+    0%,100%{transform:rotate(0deg);}
+    50%{transform:rotate(1.5deg);}
+  }
+  @keyframes lunge{
+    0%,100%{transform:translateX(0) translateY(0);}
+    50%{transform:translateX(4px) translateY(6px);}
+  }
+  @keyframes bridge{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+  }
+  @keyframes birddog{
+    0%,100%{transform:scaleX(1);}
+    50%{transform:scaleX(1.15);}
+  }
+  @keyframes catcow{
+    0%,100%{transform:translateY(0) scaleY(1);}
+    50%{transform:translateY(-4px) scaleY(1.08);}
+  }
+  @keyframes crawl{
+    0%,100%{transform:translateX(-6px);}
+    50%{transform:translateX(6px);}
+  }
+  @keyframes rotate360{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+  }
+  @keyframes stretchpulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+  }
+  @keyframes breathe{
+    0%,100%{transform:scale(1); opacity:.85;}
+    50%{transform:scale(1.25); opacity:1;}
+  }
+  @keyframes core{
+    0%,100%{transform:rotate(0deg);}
+    50%{transform:rotate(8deg);}
+  }
+
+  .anim-squat{animation:squat 1.1s ease-in-out infinite;}
+  .anim-pushup{animation:pushup 1s ease-in-out infinite;}
+  .anim-plank{animation:planktilt 2.4s ease-in-out infinite;}
+  .anim-lunge{animation:lunge 1.2s ease-in-out infinite;}
+  .anim-bridge{animation:bridge 1.3s ease-in-out infinite;}
+  .anim-birddog{animation:birddog 1.4s ease-in-out infinite;}
+  .anim-catcow{animation:catcow 1.6s ease-in-out infinite;}
+  .anim-crawl{animation:crawl 1s ease-in-out infinite;}
+  .anim-rotation{animation:rotate360 2.2s linear infinite; transform-origin:50% 60%;}
+  .anim-stretch{animation:stretchpulse 2s ease-in-out infinite;}
+  .anim-breathe{animation:breathe 3s ease-in-out infinite; transform-origin:center;}
+  .anim-core{animation:core 1s ease-in-out infinite; transform-origin:50% 70%;}
+
+  footer{
+    position:fixed; bottom:0; left:0; right:0; background:var(--bg2);
+    border-top:1px solid #ffffff12; padding:10px 16px; text-align:center;
+    font-size:12px; color:var(--grey);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Callisthénie <span>CARL</span></h1>
+  <div class="sub">Programme intermédiaire · sans équipement · mobilité &amp; santé</div>
+</header>
+
+<div class="days-nav" id="daysNav"></div>
+
+<main id="main"></main>
+
+<footer id="footerStatus">Chargement...</footer>
+
+<script>
+const PROGRAM = [
+  { key:"lun", label:"Lun", title:"Réveil & Mobilité", focus:"Mobilité articulaire du matin",
+    exercises:[
+      {name:"Cat-Cow", detail:"10 répétitions lentes", anim:"catcow"},
+      {name:"Bird Dog", detail:"3 x 8 par côté", anim:"birddog"},
+      {name:"Cercles de hanches", detail:"10 par côté", anim:"rotation"},
+      {name:"Chien tête en bas → Cobra", detail:"8 répétitions", anim:"stretch"},
+      {name:"Squat profond maintenu", detail:"3 x 30 sec", anim:"squat", timer:30},
+    ]},
+  { key:"mar", label:"Mar", title:"Force Haut du Corps", focus:"Poitrine, épaules, triceps",
+    exercises:[
+      {name:"Pompes classiques", detail:"4 x 12", anim:"pushup"},
+      {name:"Pompes diamant", detail:"3 x 8", anim:"pushup"},
+      {name:"Superman", detail:"3 x 12", anim:"bridge"},
+      {name:"Dips sur chaise", detail:"3 x 10", anim:"pushup"},
+      {name:"Gainage planche", detail:"3 x 40 sec", anim:"plank", timer:40},
+    ]},
+  { key:"mer", label:"Mer", title:"Mobilité & Bas du Corps", focus:"Jambes et hanches",
+    exercises:[
+      {name:"Squats profonds", detail:"4 x 15", anim:"squat"},
+      {name:"Fentes marchées", detail:"3 x 10 par jambe", anim:"lunge"},
+      {name:"Pont fessier", detail:"3 x 15", anim:"bridge"},
+      {name:"Étirement papillon", detail:"2 x 30 sec", anim:"stretch", timer:30},
+      {name:"Cossack squat mobilité", detail:"2 x 8 par côté", anim:"lunge"},
+    ]},
+  { key:"jeu", label:"Jeu", title:"Full Body Flow", focus:"Cardio léger & coordination",
+    exercises:[
+      {name:"Burpees sans saut", detail:"3 x 10", anim:"squat"},
+      {name:"Mountain climbers", detail:"3 x 20", anim:"core"},
+      {name:"Bear crawl", detail:"3 x 20 mètres", anim:"crawl"},
+      {name:"Crab walk", detail:"3 x 20 mètres", anim:"crawl"},
+      {name:"Gainage latéral", detail:"2 x 30 sec par côté", anim:"plank", timer:30},
+    ]},
+  { key:"ven", label:"Ven", title:"Haut du Corps & Core", focus:"Force et gainage",
+    exercises:[
+      {name:"Pompes archer", detail:"3 x 6 par côté", anim:"pushup"},
+      {name:"Pike push-ups", detail:"3 x 8", anim:"pushup"},
+      {name:"Planche bras tendus", detail:"3 x 30 sec", anim:"plank", timer:30},
+      {name:"Superman maintenu", detail:"3 x 20 sec", anim:"bridge", timer:20},
+      {name:"Crunch bicyclette", detail:"3 x 20", anim:"core"},
+    ]},
+  { key:"sam", label:"Sam", title:"Mobilité & Récupération Active", focus:"Détente et souplesse",
+    exercises:[
+      {name:"Salutation au soleil", detail:"5 cycles", anim:"stretch"},
+      {name:"Étirement 90/90", detail:"2 x 30 sec par côté", anim:"stretch", timer:30},
+      {name:"Rotation thoracique", detail:"2 x 10 par côté", anim:"rotation"},
+      {name:"Fente arrière + rotation", detail:"2 x 10", anim:"lunge"},
+      {name:"Respiration diaphragmatique", detail:"3 minutes", anim:"breathe", timer:180},
+    ]},
+  { key:"dim", label:"Dim", title:"Repos / Étirements", focus:"Récupération complète",
+    exercises:[
+      {name:"Étirement complet du corps", detail:"Routine douce, 10 min", anim:"stretch"},
+      {name:"Étirements statiques", detail:"5 postures x 30 sec", anim:"stretch", timer:30},
+      {name:"Respiration & méditation", detail:"5 minutes", anim:"breathe", timer:300},
+    ]},
+];
+
+const STICK_FIGURE = `
+<svg class="fig" viewBox="0 0 56 56">
+  <g class="fig-body">
+    <circle class="head" cx="28" cy="10" r="5"/>
+    <line x1="28" y1="15" x2="28" y2="32"/>
+    <line x1="28" y1="20" x2="16" y2="26"/>
+    <line x1="28" y1="20" x2="40" y2="26"/>
+    <line x1="28" y1="32" x2="18" y2="46"/>
+    <line x1="28" y1="32" x2="38" y2="46"/>
+  </g>
+</svg>`;
+
+let state = { day: null, done: {} };
+const STORAGE_KEY = 'callisthenie-carl-progress';
+
+function loadState(){
+  const today = new Date();
+  const dayIdx = (today.getDay() + 6) % 7; // lundi=0
+  state.day = PROGRAM[dayIdx].key;
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) state.done = JSON.parse(raw);
+  } catch(e) {
+    state.done = {};
+  }
+}
+
+function saveState(){
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state.done));
+  } catch(e) { /* stockage indisponible, on continue sans persistance */ }
+}
+
+function renderDaysNav(){
+  const nav = document.getElementById('daysNav');
+  nav.innerHTML = '';
+  PROGRAM.forEach(day => {
+    const pill = document.createElement('div');
+    const doneCount = Object.keys(state.done[day.key] || {}).length;
+    const allDone = doneCount === day.exercises.length;
+    pill.className = 'day-pill' + (day.key === state.day ? ' active' : '') + (allDone ? ' done' : '');
+    pill.textContent = day.label;
+    pill.onclick = () => { state.day = day.key; render(); };
+    nav.appendChild(pill);
+  });
+}
+
+function toggleExercise(dayKey, idx){
+  if (!state.done[dayKey]) state.done[dayKey] = {};
+  if (state.done[dayKey][idx]) delete state.done[dayKey][idx];
+  else state.done[dayKey][idx] = true;
+  saveState();
+  render();
+}
+
+function startTimer(seconds, btn, displayEl){
+  let remaining = seconds;
+  btn.disabled = true;
+  displayEl.textContent = remaining + ' s';
+  const interval = setInterval(() => {
+    remaining--;
+    displayEl.textContent = remaining + ' s';
+    if (remaining <= 0){
+      clearInterval(interval);
+      displayEl.textContent = 'Terminé ✓';
+      btn.disabled = false;
+    }
+  }, 1000);
+}
+
+function render(){
+  renderDaysNav();
+  const day = PROGRAM.find(d => d.key === state.day);
+  const doneMap = state.done[day.key] || {};
+  const doneCount = Object.keys(doneMap).length;
+  const total = day.exercises.length;
+
+  const main = document.getElementById('main');
+  main.innerHTML = `
+    <div class="day-title">${day.title}</div>
+    <div class="day-focus">${day.focus}</div>
+    <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:${(doneCount/total*100).toFixed(0)}%"></div></div>
+  `;
+
+  day.exercises.forEach((ex, idx) => {
+    const isDone = !!doneMap[idx];
+    const card = document.createElement('div');
+    card.className = 'exercise-card' + (isDone ? ' completed' : '');
+    card.innerHTML = `
+      <div class="ex-top">
+        <div class="ex-visual">${STICK_FIGURE.replace('fig-body', 'fig-body anim-' + ex.anim)}</div>
+        <div class="ex-info">
+          <p class="ex-name">${ex.name}</p>
+          <p class="ex-detail">${ex.detail}</p>
+        </div>
+        <div class="ex-check ${isDone ? 'checked' : ''}" data-idx="${idx}">✓</div>
+      </div>
+      ${ex.timer ? `
+      <div class="ex-timer-row">
+        <button class="timer-btn" data-seconds="${ex.timer}">▶ Lancer ${ex.timer}s</button>
+        <span class="timer-display"></span>
+      </div>` : ''}
+    `;
+    card.querySelector('.ex-check').onclick = () => toggleExercise(day.key, idx);
+    const timerBtn = card.querySelector('.timer-btn');
+    if (timerBtn){
+      const display = card.querySelector('.timer-display');
+      timerBtn.onclick = () => startTimer(ex.timer, timerBtn, display);
+    }
+    main.appendChild(card);
+  });
+
+  if (doneCount === total){
+    const msg = document.createElement('div');
+    msg.className = 'day-complete-msg';
+    msg.textContent = '🎉 Séance terminée, bravo !';
+    main.appendChild(msg);
+  }
+
+  document.getElementById('footerStatus').textContent =
+    `${doneCount}/${total} exercices complétés aujourd'hui`;
+}
+
+loadState();
+render();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
